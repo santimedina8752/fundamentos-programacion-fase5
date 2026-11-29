@@ -2,6 +2,8 @@
 # UNAD - Fundamentos de Programación (Código: 213022)
 # Fase 5 - Evaluación Final POA
 # Problema Seleccionado: Problema 3 (Inventario)
+# Estudiante: Santiago Medina López
+# Grupo 2204
 # ===================================================
 
 def calcular_cantidad_a_pedir(stock_actual, stock_minimo):
